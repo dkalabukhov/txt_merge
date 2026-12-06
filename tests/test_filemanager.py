@@ -18,9 +18,9 @@ def test_read_file_cp1251(tmp_path: Path) -> None:
     file_path.write_bytes("Привет, мир!".encode("cp1251"))
 
     actual = read_file(file_path)
-    excepted = 'Привет, мир!'
+    excpected = 'Привет, мир!'
 
-    assert actual == excepted
+    assert actual == excpected
 
 
 def test_read_and_merge_files(tmp_path: Path) -> None:
