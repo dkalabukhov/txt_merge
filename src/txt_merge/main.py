@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from txt_merge.file_dialogs import select_file, select_filepath_to_save
-from txt_merge.file_manager import merge_files, read_file, save_file
+from txt_merge.file_manager import merge_files, read_file, write_file
 
 
 def validate_filepath(filepath: Path | None) -> bool:
@@ -37,7 +37,7 @@ def main():
         print('Отмена сохранения файла. Программа завершена')
 
     if file_path_to_save is not None:
-        save_file(data, file_path_to_save)
+        write_file(data, file_path_to_save)
 
     print(f'Объединенный файл сохранен в: {file_path_to_save}')
     input('Нажмите enter для выхода из программы...')

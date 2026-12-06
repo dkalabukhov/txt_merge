@@ -12,5 +12,5 @@ def merge_files(data1: str, data2: str) -> str:
     return data1 + '\n' + data2
 
 
-def save_file(merged_data: str, path: Path) -> None:
+def write_file(merged_data: str, path: Path) -> None:
     path.write_text(merged_data)
