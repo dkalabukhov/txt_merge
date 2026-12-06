@@ -9,3 +9,8 @@ lint:
 
 lint-fix:
 	uv run ruff check --fix
+
+test:
+	pytest -v
+
+.PHONY: install run lint lint-fix test

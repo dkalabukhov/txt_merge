@@ -9,4 +9,10 @@ wheels/
 # Virtual environments
 .venv
 
+# ruff
+.ruff_cache/
+
+# pytest
+.pytest_cache
+
 .DS_Store

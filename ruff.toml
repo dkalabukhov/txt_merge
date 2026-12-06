@@ -3,6 +3,7 @@ line-length = 80
 [lint]
 preview = true
 select = ["E", "F", "I", "C90", "UP", "B", "S", "FURB", "RUF"]
+ignore = ["ambiguous-unicode-character-string"]
 
 [lint.per-file-ignores]
 # В init-модулях допустимы неиспользуемые импорты
