@@ -1,6 +1,6 @@
 import tkinter as tk
-from tkinter import filedialog
 from pathlib import Path
+from tkinter import filedialog
 
 
 def select_file() -> Path | None:

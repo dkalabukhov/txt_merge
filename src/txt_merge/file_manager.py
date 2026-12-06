@@ -1,5 +1,6 @@
 from pathlib import Path
 
+
 def read_file(file: Path) -> str:
     try:
         return file.read_text(encoding='utf-8')
