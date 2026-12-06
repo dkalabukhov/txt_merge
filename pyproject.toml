@@ -10,7 +10,7 @@ requires-python = ">=3.15"
 dependencies = []
 
 [project.scripts]
-txt-merge = "txt_merge:main"
+txt-merge = "txt_merge.main:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
