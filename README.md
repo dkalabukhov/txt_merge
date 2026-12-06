@@ -32,13 +32,13 @@ Install project dependencies:
 uv sync
 ```
 
-## Usage
-
-Install dependencies:
+Alternatively, use:
 
 ```bash
 make install
 ```
+
+## Usage
 
 Run the application:
 
